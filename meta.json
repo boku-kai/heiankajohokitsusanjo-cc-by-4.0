@@ -1,0 +1,39 @@
+{
+ "id": "w195",
+ "repo": "heiankajohokitsusanjo-cc-by-4.0",
+ "repository": "https://github.com/boku-kai/heiankajohokitsusanjo-cc-by-4.0",
+ "title": "平安何如奉橘三帖",
+ "writer": "王羲之",
+ "script": "行書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "books/npm-s000050",
+   "title": "晉王羲之平安何如奉橘三帖 卷 (國立故宮博物院)",
+   "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E6%9B%B8000050_%E6%99%89%E7%8E%8B%E7%BE%B2%E4%B9%8B%E5%B9%B3%E5%AE%89%E4%BD%95%E5%A6%82%E5%A5%89%E6%A9%98%E4%B8%89%E5%B8%96_%E5%8D%B7.pdf",
+   "credit": "晉王羲之平安何如奉橘三帖 卷。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw (Wikimedia Commons の PDF「NPM-故書000050 晉王羲之平安何如奉橘三帖 卷」から)",
+   "frames": [
+    {
+     "file": "books/npm-s000050/images/002.jpg",
+     "thumb": "books/npm-s000050/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 3058,
+     "height": 2289,
+     "rect": [
+      0,
+      107,
+      2578,
+      1865
+     ]
+    }
+   ]
+  }
+ ]
+}
